@@ -116,7 +116,7 @@ transport, so it does not need credentials or a live Harn server.
 - SSE parsing for browser and Node `fetch` streams.
 - WebSocket URL/connection helpers for task event streams.
 - Polling and webhook helpers for approval-required task states, including
-  Harn Cloud outbound webhook signature verification.
+  outbound webhook signature verification.
 - Session truncation and local permission-request response helpers.
 - Tool definition helpers for agent-side handler code.
 - Examples in `examples/` for quickstart, streaming, device auth, approvals,
@@ -140,10 +140,10 @@ As of the 2026-05-23 security sweep:
   `bearerTokenAuth` (the Harn API has a single bearer scheme). They will
   continue to work; new code should prefer the explicit names.
 
-## Harn Cloud webhooks
+## Webhooks
 
-`parseApprovalWebhook` verifies Harn Cloud outbound webhook deliveries when you
-pass the endpoint signing secret, `X-Harn-Signature`, and an optional replay
+`parseApprovalWebhook` verifies outbound webhook deliveries from a Harn server
+that signs them. Pass the endpoint signing secret, `X-Harn-Signature`, and an optional replay
 tolerance:
 
 ```ts
@@ -185,4 +185,5 @@ Release and npm setup instructions live in
 
 ## License
 
-Apache-2.0
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
