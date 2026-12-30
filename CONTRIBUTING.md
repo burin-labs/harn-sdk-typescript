@@ -90,7 +90,7 @@ Add a test alongside any change to these.
 `prepack` runs `pnpm build`, so the published tarball is always built from the
 committed source. Run `pnpm pack:dry-run` before publishing and read the file
 list: `package.json` includes the generator executable, `dist`,
-`spec/openapi.yaml`, the binding guide, the README, and the license. An accidental
+`spec/openapi.yaml`, the binding guide, the README, and both licenses. An accidental
 widening is easiest to catch there.
 
 Nothing is on npm yet, so the first publish also creates the package name.
